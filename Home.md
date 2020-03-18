@@ -2,7 +2,7 @@
 ## 3.1
 1. Character lcd er bara hægt að skrifa stafi í 5x7 pixel svæði en graphical lcd er stórt diplay sem er hægt að teikna og 
    skrifa alskonar á
-2.
-3.
-4.
-5.
+2. RS pininn er notaður til þess að segja lcd hvort við sendum commands eða data í lcd 
+3. ef rw pinnin er settur í ground þá er hann settur í write mode sem skrifar á skjáinn
+4. 32 stafi 16 í línu
+5. ef það er notað 4 pinna þá ertu að nota 4 bit en ef þú notar 8 er það 8 bit, en það er ekki mikil breyting á milli þeirra
