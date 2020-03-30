@@ -13,3 +13,10 @@
 3. Með því að nota H Bridge
 4. Það tekur lítið rafmagn og amplifiar það
 5. NPN transistor kveikir á sér þegar rafmagn fer í gegnum basið á honum en pnp kveikir á sér þegar það er ekkert 
+
+1. Til að sjórna hversu mikið rafmagn motorinn fær sem stjórnar hraðanum á motronum
+
+## 3.3
+1. stoppa motorinn og láta hann fara afturábak
+2. L293D hefur innbyggða diodu en ekki L293D
+3. 
